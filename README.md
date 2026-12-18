@@ -3,7 +3,7 @@
 </hr>
 
 - Information Technology Technician for the Internet (IFRS Rio Grande Campus) | 02/2016 - 12/2019
-- Computer Engineering (UFPEL Anglo Campus) | 03/2020 - Present
+- Computer Engineering (UFPEL Anglo Campus) | 03/2020 - 12/2026
 
 I have several years of experience studying and working. I have participated in various academic projects and engaged in personal projects, many of which are available in my repositories.
 
